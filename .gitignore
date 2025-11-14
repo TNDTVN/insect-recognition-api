@@ -1,0 +1,42 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ---- Virtual Environment ----
+venv/
+env/
+
+# ---- Environment variables ----
+.env
+
+# ---- Dataset or large ML files ----
+*.zip
+*.tar
+*.tar.gz
+
+# ---- ML models (không commit các thư mục YOLO) ----
+src/ml/insect_204_yolo12n/
+src/ml/insect_204_yolo12m/
+src/ml/insect_20_yolo12m_old/
+src/ml/insect_20_yolo12n_old/
+
+# Nếu bạn có thư mục lưu mô hình chung
+src/ml/models/
+*.pt
+*.onnx
+
+# ---- OS / Editor files ----
+.DS_Store
+Thumbs.db
+
+# ---- IDE ----
+.vscode/
+.idea/
+
+# ---- Logs ----
+*.log
+
+# ---- Alembic cache (nếu muốn) ----
+alembic/versions/*.pyc

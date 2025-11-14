@@ -1,0 +1,182 @@
+[
+    {
+        "name_en": "Aedes aegypti",
+        "name_vi": "Muỗi vằn",
+        "description": "Loài muỗi Aedes aegypti là một trong những loài truyền bệnh nguy hiểm nhất, đặc biệt nổi tiếng với vai trò truyền bệnh sốt xuất huyết và Zika. Chúng thường xuất hiện ở khu vực nhiệt đới và cận nhiệt đới, ưa thích sinh sản trong nước đọng.",
+        "harm": "Truyền các bệnh nguy hiểm như sốt xuất huyết, Zika, và đôi khi sốt rét, gây ảnh hưởng nghiêm trọng đến sức khỏe con người, đặc biệt ở trẻ em và người già.",
+        "benefit": "Không có lợi ích đáng kể đối với con người, nhưng đóng vai trò trong chuỗi thức ăn tự nhiên.",
+        "prevention": "Sử dụng màn chống muỗi, xịt thuốc diệt muỗi, loại bỏ nước đọng trong các dụng cụ chứa nước như lốp xe cũ hoặc chậu.",
+        "class_id": 0
+    },
+    {
+        "name_en": "Butterflies",
+        "name_vi": "Bướm",
+        "description": "Bướm là một nhóm côn trùng thuộc bộ Lepidoptera, nổi bật với đôi cánh rực rỡ và đa dạng màu sắc. Chúng trải qua quá trình biến thái hoàn chỉnh từ sâu bướm thành bướm trưởng thành.",
+        "harm": "Ít gây hại, nhưng một số loài sâu bướm có thể phá hoại lá cây hoặc cây trồng trong giai đoạn phát triển.",
+        "benefit": "Thụ phấn cho hoa, góp phần duy trì đa dạng sinh học và cân bằng hệ sinh thái tự nhiên.",
+        "prevention": "Không cần thiết trừ khi sâu bướm phá hoại nghiêm trọng, có thể dùng lưới che hoặc thuốc trừ sâu sinh học.",
+        "class_id": 1
+    },
+    {
+        "name_en": "Chrysina resplendens",
+        "name_vi": "Bọ cánh cứng ngọc",
+        "description": "Loài bọ cánh cứng ngọc nổi bật với lớp vỏ lấp lánh như ngọc, thường sống trong rừng nhiệt đới. Chúng có khả năng phản chiếu ánh sáng nhờ cấu trúc vi mô trên cánh.",
+        "harm": "Không gây hại đáng kể cho con người hoặc cây trồng.",
+        "benefit": "Tham gia phân hủy chất hữu cơ trong tự nhiên, hỗ trợ tái chế dinh dưỡng trong hệ sinh thái rừng.",
+        "prevention": "Không cần thiết do không gây hại.",
+        "class_id": 2
+    },
+    {
+        "name_en": "Cicindela aurulenta",
+        "name_vi": "Bọ hổ",
+        "description": "Bọ hổ là loài bọ săn mồi nhanh nhẹn, có khả năng chạy và bay để bắt mồi. Chúng thường sống ở khu vực cát hoặc đất trống, săn các côn trùng nhỏ.",
+        "harm": "Không gây hại cho người, đôi khi chỉ cắn nhẹ khi bị đe dọa.",
+        "benefit": "Kiểm soát quần thể côn trùng có hại khác trong tự nhiên.",
+        "prevention": "Không cần thiết.",
+        "class_id": 3
+    },
+    {
+        "name_en": "Coccinella septempunctata",
+        "name_vi": "Bọ rùa",
+        "description": "Bọ rùa có 7 chấm là loài phổ biến, được yêu thích nhờ ngoại hình đáng yêu. Chúng là bạn của nông dân nhờ khả năng tiêu diệt sâu bọ.",
+        "harm": "Không gây hại, hoàn toàn an toàn cho con người.",
+        "benefit": "Ăn sâu hại cây như rệp, bảo vệ mùa màng và giảm nhu cầu sử dụng thuốc trừ sâu.",
+        "prevention": "Không cần thiết.",
+        "class_id": 4
+    },
+    {
+        "name_en": "Cockroach",
+        "name_vi": "Gián",
+        "description": "Gián là loài côn trùng sống trong môi trường bẩn, thường xuất hiện ở nhà bếp hoặc nơi ẩm ướt, có khả năng thích nghi cao.",
+        "hp": "Truyền bệnh như tiêu chảy, kiết lỵ, và gây ô nhiễm thực phẩm do mang vi khuẩn.",
+        "benefit": "Không có lợi ích đáng kể đối với con người.",
+        "prevention": "Giữ vệ sinh, bịt khe hở, sử dụng bẫy hoặc thuốc diệt gián.",
+        "class_id": 5
+    },
+    {
+        "name_en": "Dysdercus cingulatus",
+        "name_vi": "Bọ xít đỏ",
+        "description": "Bọ xít đỏ là loài côn trùng hút nhựa cây, thường gây hại cho cây trồng công nghiệp như bông vải, với màu sắc đỏ đặc trưng.",
+        "harm": "Gây thiệt hại lớn cho cây trồng bằng cách hút nhựa và truyền bệnh.",
+        "benefit": "Không đáng kể trong môi trường tự nhiên.",
+        "prevention": "Dùng thuốc trừ sâu, loại bỏ cỏ dại nơi chúng sinh sản.",
+        "class_id": 6
+    },
+    {
+        "name_en": "Forficula auricularia",
+        "name_vi": "Bọ đuôi kìm",
+        "description": "Bọ đuôi kìm có càng kìm đặc trưng, thường sống dưới đất hoặc trong các kẽ cây, hoạt động mạnh vào ban đêm.",
+        "harm": "Ít gây hại, đôi khi cắn nhẹ khi bị quấy rầy.",
+        "benefit": "Ăn sâu bọ nhỏ và ấu trùng, hỗ trợ bảo vệ cây trồng.",
+        "prevention": "Không cần thiết.",
+        "class_id": 7
+    },
+    {
+        "name_en": "Formicidae",
+        "name_vi": "Kiến",
+        "description": "Kiến là loài côn trùng xã hội, sống thành đàn với tổ chức chặt chẽ, phân chia công việc rõ ràng giữa các cá thể.",
+        "harm": "Hại mùa màng, cắn người, và đôi khi làm hỏng đồ vật.",
+        "benefit": "Kiểm soát côn trùng khác, làm tơi đất trong tự nhiên.",
+        "prevention": "Dùng bả kiến, bịt khe hở nơi chúng xâm nhập.",
+        "class_id": 8
+    },
+    {
+        "name_en": "Gryllotalpa africana",
+        "name_vi": "Dế trũi",
+        "description": "Dế trũi sống dưới đất, đào hang sâu để trú ẩn và săn mồi, thường xuất hiện ở cánh đồng hoặc vườn cây.",
+        "harm": "Phá hoại rễ cây và cây con bằng cách đào hang.",
+        "benefit": "Không đáng kể đối với con người.",
+        "prevention": "Dùng bẫy, thuốc trừ sâu, hoặc làm đất để tiêu diệt.",
+        "class_id": 9
+    },
+    {
+        "name_en": "Gryllus bimaculatus",
+        "name_vi": "Dế mèn",
+        "description": "Dế mèn là loài côn trùng kêu lớn vào ban đêm, thường được nuôi làm thức ăn hoặc tham gia các cuộc thi dế ở một số nơi.",
+        "harm": "Ít gây hại, chỉ gây ồn ào vào ban đêm.",
+        "benefit": "Cung cấp dinh dưỡng cao, được dùng trong chăn nuôi và làm thức ăn.",
+        "prevention": "Không cần thiết.",
+        "class_id": 10
+    },
+    {
+        "name_en": "Heterometrus spinifer",
+        "name_vi": "Bọ cạp rừng",
+        "description": "Bọ cạp rừng có nọc độc nhẹ, sống ở khu vực rừng hoặc nơi ẩm ướt, thường săn mồi vào ban đêm.",
+        "harm": "Cắn gây đau, nhưng hiếm khi nguy hiểm đến tính mạng.",
+        "benefit": "Kiểm soát quần thể côn trùng khác trong tự nhiên.",
+        "prevention": "Tránh nơi ẩm ướt, dùng bẫy hoặc đèn bắt.",
+        "class_id": 11
+    },
+    {
+        "name_en": "Hierodula patellifera",
+        "name_vi": "Bọ ngựa",
+        "description": "Bọ ngựa là loài săn mồi bằng cách phục kích, có khả năng xoay đầu 180 độ để quan sát môi trường.",
+        "harm": "Không gây hại cho con người.",
+        "benefit": "Ăn sâu hại cây, hỗ trợ nông nghiệp tự nhiên.",
+        "prevention": "Không cần thiết.",
+        "class_id": 12
+    },
+    {
+        "name_en": "Leafhopper",
+        "name_vi": "Rầy xanh lúa",
+        "description": "Rầy xanh lúa là loài côn trùng nhỏ, hút nhựa cây lúa và truyền bệnh cho cây trồng, đặc biệt phổ biến ở châu Á.",
+        "harm": "Truyền bệnh như vàng lùn, lùn xoăn lá cho lúa.",
+        "benefit": "Không có.",
+        "prevention": "Quản lý nước ruộng, dùng thuốc trừ sâu sinh học.",
+        "class_id": 13
+    },
+    {
+        "name_en": "Lethocerus indicus",
+        "name_vi": "Cà cuống",
+        "description": "Cà cuống là loài côn trùng nước lớn, có mùi đặc trưng do tiết chất từ tuyến hậu môn, thường sống ở ao hồ.",
+        "harm": "Không gây hại cho con người.",
+        "benefit": "Cung cấp dinh dưỡng, kiểm soát côn trùng nước.",
+        "prevention": "Không cần thiết.",
+        "class_id": 14
+    },
+    {
+        "name_en": "Libellulidae",
+        "name_vi": "Chuồn chuồn",
+        "description": "Chuồn chuồn là loài côn trùng bay nhanh, săn mồi trên không, thường xuất hiện ở gần nước vào mùa hè.",
+        "harm": "Không gây hại.",
+        "benefit": "Ăn muỗi và côn trùng nhỏ, hỗ trợ kiểm soát dịch bệnh.",
+        "prevention": "Không cần thiết.",
+        "class_id": 15
+    },
+    {
+        "name_en": "Parapoynx stagnalis",
+        "name_vi": "Bướm đêm",
+        "description": "Bướm đêm sống gần nước, ấu trùng gây hại cho cây trồng ven sông bằng cách ăn lá và thân cây.",
+        "harm": "Phá hoại cây trồng ven sông và kênh rạch.",
+        "benefit": "Không đáng kể.",
+        "prevention": "Dùng bẫy ánh sáng, kiểm soát nước.",
+        "class_id": 16
+    },
+    {
+        "name_en": "Scarabaeus sacer",
+        "name_vi": "Bọ hung",
+        "description": "Bọ hung là loài côn trùng lăn phân, có ý nghĩa văn hóa trong nhiều nền văn minh cổ đại như Ai Cập.",
+        "harm": "Không gây hại.",
+        "benefit": "Phân hủy chất thải động vật, tái tạo đất.",
+        "prevention": "Không cần thiết.",
+        "class_id": 17
+    },
+    {
+        "name_en": "Scolopendra subspinipes",
+        "name_vi": "Rết",
+        "description": "Rết là loài săn mồi với nhiều chân, có nọc độc để hạ gục con mồi, thường sống ở nơi ẩm ướt.",
+        "harm": "Cắn gây đau, hiếm khi nguy hiểm nếu được xử lý kịp thời.",
+        "benefit": "Kiểm soát côn trùng nhỏ trong tự nhiên.",
+        "prevention": "Tránh nơi ẩm ướt, dùng bẫy hoặc thuốc diệt.",
+        "class_id": 18
+    },
+    {
+        "name_en": "Vespula vulgaris",
+        "name_vi": "Ong bắp cày",
+        "description": "Ong bắp cày sống thành đàn, có nọc độc mạnh, thường xây tổ ở nơi cao hoặc dưới đất.",
+        "harm": "Cắn gây đau, nguy hiểm cho người dị ứng nếu bị đốt nhiều.",
+        "benefit": "Kiểm soát sâu bọ và côn trùng khác.",
+        "prevention": "Tránh gần tổ, dùng thuốc diệt hoặc gọi chuyên gia.",
+        "class_id": 19
+    }
+]

@@ -1,0 +1,11 @@
+[
+    {
+        "name_en": "Aedes aegypti",
+        "name_vi": "Muỗi vằn",
+        "description": "Loài muỗi Aedes aegypti là một trong những loài truyền bệnh nguy hiểm nhất, đặc biệt nổi tiếng với vai trò truyền bệnh sốt xuất huyết và Zika. Chúng thường xuất hiện ở khu vực nhiệt đới và cận nhiệt đới, ưa thích sinh sản trong nước đọng.",
+        "harm": "Truyền các bệnh nguy hiểm như sốt xuất huyết, Zika, và đôi khi sốt rét, gây ảnh hưởng nghiêm trọng đến sức khỏe con người, đặc biệt ở trẻ em và người già.",
+        "benefit": "Không có lợi ích đáng kể đối với con người, nhưng đóng vai trò trong chuỗi thức ăn tự nhiên.",
+        "prevention": "Sử dụng màn chống muỗi, xịt thuốc diệt muỗi, loại bỏ nước đọng trong các dụng cụ chứa nước như lốp xe cũ hoặc chậu.",
+        "class_id": 0
+    }
+]
