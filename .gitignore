@@ -1,5 +1,5 @@
 # ---- Python ----
-__pycache__/
+__mycache__/
 *.pyc
 *.pyo
 *.pyd
@@ -16,7 +16,7 @@ env/
 *.tar
 *.tar.gz
 
-# ---- ML models (không commit các thư mục YOLO) ----
+# ---- ML models (kong commit các thư mục YOLO) ----
 src/ml/insect_204_yolo12n/
 src/ml/insect_204_yolo12m/
 src/ml/insect_20_yolo12m_old/
