@@ -22,6 +22,8 @@ src/ml/insect_204_yolo12n/
 src/ml/insect_204_yolo12m/
 src/ml/insect_20_yolo12m_old/
 src/ml/insect_20_yolo12n_old/
+src/public/images/
+src/public/image-detection/
 
 # Nếu bạn có thư mục lưu mô hình chung
 src/ml/models/
