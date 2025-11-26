@@ -1,46 +1,44 @@
 # api/routers/species.py
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
-from sqlalchemy import func, distinct
+from sqlalchemy import func, distinct, asc
 from typing import List
 from ...core.database import get_db
 from ...models.species import Species
+from ...models.model_registry import ModelRegistry  # Import ModelRegistry
 from ...schemas.species import SpeciesResponse
 
 router = APIRouter()
+
+
+def get_active_model_id(db: Session):
+    """Hàm phụ trợ để lấy ID của model đang hoạt động"""
+    active_model = db.query(ModelRegistry).filter(
+        ModelRegistry.is_active == True).first()
+    return active_model.id if active_model else None
 
 
 @router.get("/", response_model=List[SpeciesResponse])
 async def get_all_species(
     skip: int = 0,
     limit: int = 20,
+    # Giữ tham số này để tương thích, nhưng logic sẽ đơn giản hóa
     distinct_only: bool = True,
     db: Session = Depends(get_db)
 ):
-    """Lấy danh sách tất cả các loài côn trùng"""
-    if distinct_only:
-        # Cách 1: Sử dụng DISTINCT ON (PostgreSQL specific)
-        try:
-            species = db.query(Species).distinct(Species.class_id).order_by(
-                Species.class_id, Species.id
-            ).offset(skip).limit(limit).all()
-        except:
-            # Cách 2: Nếu DISTINCT ON không hoạt động, sử dụng subquery với row_number
-            from sqlalchemy import select, text
+    """Lấy danh sách loài thuộc Model đang hoạt động"""
+    model_id = get_active_model_id(db)
 
-            # Subquery để lấy các species duy nhất theo class_id
-            subquery = db.query(
-                Species.class_id,
-                func.min(Species.id).label('min_id')
-            ).group_by(Species.class_id).subquery()
+    if not model_id:
+        return []
 
-            species = db.query(Species).join(
-                subquery,
-                Species.id == subquery.c.min_id
-            ).offset(skip).limit(limit).all()
-    else:
-        # Lấy tất cả species (bao gồm trùng lặp)
-        species = db.query(Species).offset(skip).limit(limit).all()
+    # Vì đã lọc theo 1 model cụ thể, thường class_id sẽ không trùng lặp trong phạm vi 1 model.
+    # Tuy nhiên, ta vẫn sort theo class_id cho đẹp.
+    species = db.query(Species).filter(
+        Species.model_id == model_id
+    ).order_by(
+        asc(Species.class_id)
+    ).offset(skip).limit(limit).all()
 
     return species
 
@@ -51,28 +49,20 @@ async def get_distinct_species(
     limit: int = 100,
     db: Session = Depends(get_db)
 ):
-    """Lấy danh sách các loài côn trùng duy nhất (không trùng class_id)"""
-    try:
-        # Thử DISTINCT ON trước
-        species = db.query(Species).distinct(Species.class_id).order_by(
-            Species.class_id, Species.id
-        ).offset(skip).limit(limit).all()
-    except:
-        # Fallback: Lấy tất cả và filter ở application level
-        all_species = db.query(Species).order_by(
-            Species.class_id, Species.id).all()
+    """
+    Lấy danh sách loài cho trang SpeciesList. 
+    Bây giờ chỉ cần lấy theo Active Model là đã đảm bảo Distinct rồi.
+    """
+    model_id = get_active_model_id(db)
 
-        # Filter duplicates bằng Python
-        seen_classes = set()
-        distinct_species = []
+    if not model_id:
+        return []
 
-        for sp in all_species:
-            if sp.class_id not in seen_classes:
-                distinct_species.append(sp)
-                seen_classes.add(sp.class_id)
-
-        # Apply pagination
-        species = distinct_species[skip:skip + limit]
+    species = db.query(Species).filter(
+        Species.model_id == model_id
+    ).order_by(
+        asc(Species.class_id)
+    ).offset(skip).limit(limit).all()
 
     return species
 
@@ -82,12 +72,15 @@ async def get_species_count(
     distinct_only: bool = True,
     db: Session = Depends(get_db)
 ):
-    """Lấy tổng số loài côn trùng"""
-    if distinct_only:
-        # Đếm số class_id duy nhất
-        count = db.query(func.count(distinct(Species.class_id))).scalar()
-    else:
-        count = db.query(func.count(Species.id)).scalar()
+    """Đếm tổng số loài của Model đang hoạt động"""
+    model_id = get_active_model_id(db)
+
+    if not model_id:
+        return {"total": 0}
+
+    count = db.query(func.count(Species.id)).filter(
+        Species.model_id == model_id
+    ).scalar()
 
     return {"total": count}
 
@@ -97,7 +90,7 @@ async def get_species_by_id(
     species_id: str,
     db: Session = Depends(get_db)
 ):
-    """Lấy thông tin chi tiết của một loài côn trùng"""
+    """Lấy thông tin chi tiết (Giữ nguyên)"""
     species = db.query(Species).filter(Species.id == species_id).first()
     if not species:
         raise HTTPException(status_code=404, detail="Species not found")
@@ -109,6 +102,15 @@ async def get_species_by_class(
     class_id: int,
     db: Session = Depends(get_db)
 ):
-    """Lấy danh sách loài theo class_id"""
-    species = db.query(Species).filter(Species.class_id == class_id).all()
+    """Lấy loài theo class_id của Model đang hoạt động"""
+    model_id = get_active_model_id(db)
+
+    if not model_id:
+        return []
+
+    species = db.query(Species).filter(
+        Species.class_id == class_id,
+        Species.model_id == model_id
+    ).all()
+
     return species
